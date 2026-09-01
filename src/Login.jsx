@@ -1,4 +1,4 @@
-import "./Login.css"; // Imports the CSS styles into this file
+import "./Login.css"; 
 
 function LoginPage() {
     return (

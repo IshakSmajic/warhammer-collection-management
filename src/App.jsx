@@ -3,7 +3,7 @@ import Login from "./Login";
 function App() {
   return (
     <div>
-      <h1>Warhammer Collection Management</h1>
+      <h1>Codex Librarium</h1>
       <Login />
     </div>
   );
